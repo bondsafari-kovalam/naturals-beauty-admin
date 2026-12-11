@@ -13,6 +13,7 @@ const items: { href: string; label: string; also?: string[] }[] = [
   { href: '/blog', label: 'Blog' },
   { href: '/faculty', label: 'Faculty' },
   { href: '/testimonials', label: 'Testimonials' },
+  { href: '/student-stories', label: 'Student Stories' },
   { href: '/workshops', label: 'Workshops' },
   { href: '/enquiries', label: 'Enquiries' },
 ]
@@ -28,7 +29,7 @@ export function AdminNav({ email, signOutAction }: { email: string; signOutActio
     <aside className="border-b border-line bg-white lg:fixed lg:inset-y-0 lg:left-0 lg:w-60 lg:border-b-0 lg:border-r">
       <div className="flex items-center justify-between px-5 py-4 lg:block lg:py-6">
         <Link href="/" className="flex items-center gap-3 lg:flex-col lg:items-start lg:gap-2">
-          <Image src="/naturals-asap-logo.png" alt="Alappuzha Naturals Beauty Academy, in partnership with ASAP Kerala" width={900} height={527} sizes="144px" priority className="h-11 w-auto lg:h-auto lg:w-36" />
+          <Image src="/alappuzha-naturals-keralam70-logo-horizontal.png" alt="Alappuzha Naturals Beauty Academy — Keralam 70" width={1400} height={450} sizes="192px" priority className="h-11 w-auto lg:h-auto lg:w-48" />
           <span className="font-display text-2xl text-ink">Admin</span>
         </Link>
         <button type="button" onClick={() => setOpen(!open)} aria-expanded={open} aria-controls="admin-menu" className="rounded border border-line px-3 py-2 text-xs font-bold uppercase tracking-wider text-brand-deep lg:hidden">
